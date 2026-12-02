@@ -28,8 +28,13 @@ Develop SQL-based analytics to deliver detailed insights into:
 - Product Performance
 - Sales Trends
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.
-🛡️ License
+
+---
+
+#🛡️ License
+--
+
 This project is licensed under the MIT License. You are free to use, modify, and share this project with proper attribution.
-🌟 About Me
+#🌟 About Me
 Hi there! I'm Azimjon Mahmudov, a Data Engineer specializing in SQL, Data Warehousing, and BI. I love solving complex problems and making data accessible and impactful!
 

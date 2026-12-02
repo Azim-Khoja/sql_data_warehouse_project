@@ -2,8 +2,7 @@
 
 Welcome to the **Data Warehouse and Analytics Project** repository !
 This project demonstrates a comprehensive data warehousing and analytics solution, from building a data warehouse to generating actionable insights. Designed as a portfolio project, it highlights industry best practices in data engineering and analytics.
-
-##__
+---
 
 & Project Requirements
 Building the Data Warehouse (Data Engineering)
@@ -16,7 +15,7 @@ Specifications
 - Scope: Focus on the latest dataset only; historization of data is not required.
 - Documentation: Provide clear documentation of the data model to support both business stakeholders and analytics teams.
 
-__
+---
 
 BI: Analytics & Reporting (Data Analytics)
 Objective

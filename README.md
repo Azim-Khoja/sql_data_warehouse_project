@@ -35,7 +35,7 @@ These insights empower stakeholders with key business metrics, enabling strategi
 🛡️ License
 ----
 
-This project is licensed under the MIT License. You are free to use, modify, and share this project with proper attribution.
+This project is licensed under the [MIT License](https://github.com/Azim-Khoja/sql_data_warehouse_project/blob/main/LICENSE). You are free to use, modify, and share this project with proper attribution.
 
 🌟 About Me
 ----
